@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Expo
+.expo/
+.expo-shared/
+web-build/
+*.tsbuildinfo
+
+# Env
+.env
+.env*.local
+
+# Native (generados)
+ios/
+android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Logs / debug
+*.log
+npm-debug.log*
+coverage/
+
+# OS
+.DS_Store
+
+# Metro
+.metro-health-check*

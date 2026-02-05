@@ -1,0 +1,16 @@
+EJECUTA ESTOS COMANDOS EN TU TERMINAL:
+
+1. Cambiar xcode-select a Xcode completo:
+   sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
+
+2. Aceptar licencia de Xcode:
+   sudo xcodebuild -license accept
+
+3. Verificar que funciona:
+   xcrun simctl list devices
+
+4. Luego reinicia Expo:
+   cd mobile
+   npm run ios
+
+NOTA: Los comandos sudo requieren tu contraseña de administrador
