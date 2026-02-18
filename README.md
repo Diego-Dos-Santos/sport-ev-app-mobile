@@ -11,3 +11,4 @@ npm start
 ```
 
 No se despliega en Vercel; usar EAS Build / Expo con la carpeta `mobile/` como raíz.
+# sport-ev-app-mobile
